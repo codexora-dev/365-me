@@ -62,3 +62,8 @@ Pretendard: Copyright (c) 2021 Kil Hyung-jin 및 원저작자, SIL Open Font Lic
 연말 편지와 작은 겨울 소품을 중심으로 시각 디자인을 변경했습니다. SVG 편지 일러스트레이션은 직접 제작했으며, 결과의 배낭·트리·장갑·등불·별·스노볼·머그·문은 Canvas에서 그립니다. 화면과 PNG가 동일한 렌더러를 사용합니다. 기존 질문과 저장 데이터는 호환됩니다.
 
 추가 로컬 폰트: Gowun Batang Regular, Copyright 2021 The Gowun Batang Project Authors. SIL Open Font License 1.1. 라이선스: assets/fonts/Gowun-OFL.txt. 원본: https://github.com/google/fonts/tree/main/ofl/gowunbatang
+
+
+## 연말 기념 카드 개편
+
+결과 카드는 깊은 초록 프레임, 겨울 가지 장식, 아치형 눈 풍경과 큰 일러스트로 구성됩니다. 1080 정사각형, 1350 세로 엽서, 1920 스토리마다 위치와 크기를 별도로 지정하여 겹침을 방지합니다. 저장 화면은 격자 포장지 위 미리보기와 세 가지 크기 버튼을 제공합니다. 개인 메모는 기본 제외하며 켜면 카드의 남은 공간 안에서 줄여 표시합니다. 질문과 저장된 결과는 계속 호환됩니다.

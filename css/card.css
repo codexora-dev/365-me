@@ -1,0 +1,26 @@
+/* The final card is a keepsake on a wrapping-paper desk. */
+.keepsake-layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:65px;align-items:start;padding-top:29px}
+.card-stage{min-width:0;background:#e4e8dc;border-radius:12px;overflow:hidden;border:1px solid #d4dbc9;position:relative}
+.card-stage-head{display:flex;justify-content:space-between;padding:17px 22px;color:#6a785f;font-size:12px;letter-spacing:.02em;border-bottom:1px solid #ccd3c0}
+.card-stage .card-preview{position:relative;min-height:490px;background-color:#e4e8dc;background-image:linear-gradient(#f3f5ed66 1px,transparent 1px),linear-gradient(90deg,#f3f5ed66 1px,transparent 1px);background-size:24px 24px;padding:34px 36px 24px;border-radius:0;display:flex;align-items:center;justify-content:center}
+.card-stage .card-preview canvas{max-width:340px;width:100%;height:auto;transform:rotate(-1.2deg);box-shadow:3px 9px 20px #344b3c30;transition:transform .25s}
+.card-stage .card-preview:hover canvas{transform:rotate(0)}
+.preview-caption{text-align:center;color:#748068;font-size:11px;margin:0;padding:5px 15px 18px;min-height:41px}
+.keepsake-layout .export-tools{padding:17px 0;min-width:0;align-self:start}
+.keepsake-layout .eyebrow{display:inline-block;font:13px Pretendard,sans-serif;color:#a45a46;border-bottom:1px solid #cda993;padding-bottom:7px;margin:0 0 14px}
+.keepsake-layout .export-tools h1{font-size:37px;line-height:1.5;margin:0 0 17px}
+.keepsake-layout .description{font-size:15px;white-space:pre-line;line-height:1.8;margin:0 0 27px;color:#78806b}
+.keepsake-layout .format-label{font-size:14px;margin:0 0 12px;font-weight:500;color:#52654a}
+.format-select{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap;opacity:0;pointer-events:none}
+.format-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.format-option{min-height:107px;border:1px solid #d5d8c8;border-radius:8px;background:#fffdf4;color:#6c765f;padding:14px 5px 10px;display:flex;flex-direction:column;align-items:center;gap:6px;transition:background .2s,border-color .2s}
+.format-option:hover{border-color:#899b7c}.format-option[aria-pressed=true]{border:1.5px solid #738567;background:#edf0e4;color:#3d573b}
+.format-icon{display:block;height:26px;width:21px;border:1.5px solid currentColor;border-radius:2px;position:relative;margin-bottom:3px}
+.format-icon:after{content:'';position:absolute;left:4px;right:4px;bottom:4px;height:2px;background:currentColor;opacity:.5}
+.format-1920{width:15px}.format-1080{width:26px}.format-title{font-size:13px;font-weight:500}.format-detail{font-size:10px;color:#91947f}
+.keepsake-layout .personal-setting{display:flex;align-items:center;gap:12px;margin-top:23px;padding:16px 0;border-top:1px dashed #d1d4c1;border-bottom:1px dashed #d1d4c1}
+.setting-title{display:block;font-size:13px;color:#54654a}.setting-description{display:block;font-size:11px;color:#91927f;margin-top:3px}.personal-setting input{flex-shrink:0}
+.keepsake-layout .export-actions{margin-top:23px}.keepsake-layout .primary{min-height:53px;font-size:15px}.download-note{font-size:11px;color:#8d927c;text-align:center;margin:11px 0 20px}
+.keepsake-layout .export-links{gap:7px 20px;margin-top:0}.keepsake-layout .export-links button{font-size:12px;padding:3px 0;min-height:32px}.keepsake-layout .disclaimer{font-size:11px;line-height:1.8;margin-top:19px;color:#949581}
+@media(max-width:900px) and (min-width:701px){.keepsake-layout{gap:30px}.keepsake-layout .export-tools h1{font-size:30px}.card-stage .card-preview{padding:25px 20px;min-height:400px}.format-title{font-size:12px}.format-detail{font-size:9px}}
+@media(max-width:700px){.keepsake-layout{grid-template-columns:1fr;gap:15px;padding-top:22px}.card-stage-head{font-size:11px;padding:13px 17px}.card-stage .card-preview{padding:25px 31px 17px;min-height:0}.card-stage .card-preview canvas{max-width:285px}.preview-caption{padding-bottom:15px;font-size:10px;min-height:30px}.keepsake-layout .export-tools{padding:9px 3px}.keepsake-layout .export-tools h1{font-size:29px;line-height:1.5}.keepsake-layout .eyebrow{font-size:12px;margin-bottom:11px}.keepsake-layout .description{font-size:13px;margin-bottom:23px}.format-option{min-height:100px}.format-title{font-size:12px}.format-detail{font-size:9px}.keepsake-layout .personal-setting{margin-top:19px}.keepsake-layout .export-links{justify-content:space-between;gap:9px}.keepsake-layout .disclaimer{font-size:10px}}
