@@ -22,7 +22,7 @@ Your year. Your story. Your 365.
 - data/: 질문, 가중치, 유형, 기본 문구, 테마
 - assets/fonts/: Pretendard Variable 및 OFL 라이선스
 - assets/images/og.png: 직접 제작한 소셜 미리보기
-- tests/: Node 기본 테스트 러너를 사용하는 분석 및 저장 테스트
+- tests/: Node 기본 테스트 러너를 사용하는 분석 테스트
 
 ## GitHub Pages
 
@@ -46,7 +46,7 @@ config.js의 year, nextYear, storageKey와 필요 시 version을 변경하세요
 
 ## 검증
 
-`npm test`로 분석 및 저장 테스트를 실행합니다. 브라우저 검증과 제한 사항은 TEST-RESULTS.md를 참고하세요.
+`npm test`로 분석 테스트를 실행합니다. 브라우저 테스트는 개발 환경에서 `npm install --no-save playwright`, `npx playwright install chromium` 후 `node tests/browser.cjs`, `node tests/edge-cases.cjs`로 실행합니다. 별도 터미널에서 3650 포트의 로컬 서버를 실행하고 스크린샷용 work 폴더를 만들어야 합니다. 브라우저 검증과 제한 사항은 TEST-RESULTS.md를 참고하세요.
 
 ## 외부 리소스와 라이선스
 
