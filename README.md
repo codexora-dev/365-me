@@ -55,3 +55,10 @@ Pretendard: Copyright (c) 2021 Kil Hyung-jin 및 원저작자, SIL Open Font Lic
 ## 제한 사항과 향후 개선
 
 네이티브 파일 공유는 브라우저가 canShare로 지원을 확인한 경우에만 표시합니다. 이외에는 PNG 저장과 서비스 주소 복사를 제공합니다. 오프라인 캐시/PWA는 포함하지 않으며 첫 실행과 JSON 로딩에 네트워크가 필요합니다. 저장 데이터가 없는 다른 기기에서는 복원할 수 없습니다. 긴 개인 문장은 카드에서 줄여 표시합니다. 실제 iOS/Android 기기 검증과 Lighthouse 정량 측정은 별도 수행이 필요합니다. 향후 접근성 사용자 테스트, 연도별 콘텐츠 패키지, 선택적 오프라인 지원을 검토할 수 있습니다.
+
+
+## 겨울 엽서 디자인 업데이트
+
+연말 편지와 작은 겨울 소품을 중심으로 시각 디자인을 변경했습니다. SVG 편지 일러스트레이션은 직접 제작했으며, 결과의 배낭·트리·장갑·등불·별·스노볼·머그·문은 Canvas에서 그립니다. 화면과 PNG가 동일한 렌더러를 사용합니다. 기존 질문과 저장 데이터는 호환됩니다.
+
+추가 로컬 폰트: Gowun Batang Regular, Copyright 2021 The Gowun Batang Project Authors. SIL Open Font License 1.1. 라이선스: assets/fonts/Gowun-OFL.txt. 원본: https://github.com/google/fonts/tree/main/ofl/gowunbatang

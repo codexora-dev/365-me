@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 580" fill="none">
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#c7d0bb" stroke-width=".6" opacity=".5"/></pattern></defs>
+<g transform="rotate(8 310 300)"><rect x="143" y="75" width="363" height="398" rx="4" fill="#e5e9de"/><rect x="143" y="75" width="363" height="398" rx="4" fill="url(#grid)"/></g>
+<path d="M93 302L305 149L525 302V500H93Z" fill="#dfc7a4" stroke="#bca17e" stroke-width="1.5"/>
+<g transform="rotate(-6 306 270)"><rect x="133" y="62" width="353" height="376" rx="4" fill="#fffdf5" stroke="#d4c8b3" stroke-width="1.5"/>
+<path d="M158 90H459" stroke="#d4c8b3" stroke-dasharray="2 5"/><text x="166" y="125" fill="#8f4138" font-size="13" font-family="Georgia,serif" letter-spacing="3">A LITTLE LETTER TO MYSELF</text>
+<text x="162" y="194" fill="#344c40" font-size="62" font-family="Georgia,serif">Dear, 2026</text><path d="M163 209Q296 219 434 208" stroke="#b95545" stroke-width="2"/>
+<g transform="translate(213 274)"><ellipse cx="47" cy="80" rx="61" ry="10" fill="#e7e6dd"/><path d="M-8 62C-8 22 95 15 105 64C109 94-10 95-8 62Z" fill="#f5f3e8" stroke="#526252" stroke-width="2"/><path d="M10 5C10-45 89-45 89 7C89 47 11 48 10 5Z" fill="#fffdf5" stroke="#526252" stroke-width="2"/><circle cx="36" cy="-4" r="2.5" fill="#344c40"/><circle cx="66" cy="-4" r="2.5" fill="#344c40"/><path d="M47 4L59 8L47 11" fill="#d6904d"/><path d="M41 18Q49 24 58 18" stroke="#344c40" stroke-width="2" stroke-linecap="round"/><ellipse cx="24" cy="7" rx="7" ry="4" fill="#e5b4a0"/><ellipse cx="75" cy="7" rx="7" ry="4" fill="#e5b4a0"/>
+<path d="M9 23Q48 35 89 21L91 35Q50 48 8 37Z" fill="#ac4d3d"/><path d="M63 37L72 75L91 69L79 35" fill="#ac4d3d"/><path d="M72 70L88 65" stroke="#f3d2ba" stroke-width="3"/><path d="M26-32L22-51L69-57L77-35Z" fill="#46624b"/><path d="M14-30L88-38" stroke="#46624b" stroke-width="7" stroke-linecap="round"/>
+<path d="M-4 45L-29 30M100 47L122 23M-26 29L-28 17M119 25L132 25" stroke="#796148" stroke-width="3" stroke-linecap="round"/><circle cx="40" cy="55" r="3" fill="#46624b"/><circle cx="43" cy="70" r="3" fill="#46624b"/></g>
+<path d="M397 262L378 293H389L369 325H393V349H402V325H426L409 293H419Z" fill="#62765a"/><circle cx="398" cy="257" r="4" fill="#bd704b"/>
+<g fill="#d6c8a9"><circle cx="192" cy="248" r="3"/><circle cx="365" cy="232" r="3"/><circle cx="449" cy="282" r="3"/><circle cx="169" cy="327" r="2"/></g>
+</g>
+<path d="M93 302L305 432L525 302V500H93Z" fill="#ead8bc" stroke="#bca17e" stroke-width="1.5"/><path d="M94 498L263 384Q304 359 347 384L524 498" fill="#f0dfc4" stroke="#bca17e" stroke-width="1.5"/>
+<circle cx="309" cy="418" r="25" fill="#a54c3e"/><path d="M298 419Q288 406 300 405Q306 404 309 410Q315 400 322 407Q329 416 309 429Z" fill="#f6e6c9"/>
+<text x="134" y="468" fill="#756650" font-size="12" font-family="Georgia,serif" transform="rotate(-6 134 468)">for all the little things.</text>
+<g transform="rotate(12 492 171)"><path d="M456 118H528V211H456Z" fill="#f8f1df" stroke="#bc6654" stroke-width="3" stroke-dasharray="3 5"/><path d="M466 128H518V201H466Z" fill="#dce5d8"/><path d="M492 143L479 165H485L474 182H510L499 165H505Z" fill="#597258"/><text x="479" y="196" fill="#8f4138" font-size="10" font-family="Georgia,serif">365</text></g>
+<g stroke="#65795f" stroke-width="2" stroke-linecap="round"><path d="M79 118V142M67 130H91M71 122L87 138M87 122L71 138"/><path d="M548 380V398M539 389H557"/></g>
+<path d="M101 521Q119 509 145 521" stroke="#ac4d3d" stroke-width="2" stroke-linecap="round"/><circle cx="548" cy="265" r="4" fill="#b95545"/><circle cx="66" cy="247" r="3" fill="#bdab83"/>
+</svg>
