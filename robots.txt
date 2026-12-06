@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /recap.html
+Disallow: /result.html
+Sitemap: https://codexora-dev.github.io/365-me/sitemap.xml

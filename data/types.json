@@ -1,0 +1,74 @@
+[
+  {
+    "id": "explorer",
+    "name": "개척의 해",
+    "en": "THE EXPLORER",
+    "line": "낯선 곳에 남긴 첫 발자국.",
+    "value": "새로운 경험",
+    "keyword": "도전",
+    "color": "#ca6847"
+  },
+  {
+    "id": "grower",
+    "name": "성장의 해",
+    "en": "THE GROWER",
+    "line": "조금씩 쌓아 올린 나의 속도.",
+    "value": "꾸준한 배움",
+    "keyword": "성장",
+    "color": "#64826a"
+  },
+  {
+    "id": "connector",
+    "name": "인연의 해",
+    "en": "THE CONNECTOR",
+    "line": "함께 보낸 시간이 남긴 온기.",
+    "value": "소중한 사람",
+    "keyword": "연결",
+    "color": "#b66b7b"
+  },
+  {
+    "id": "resilient",
+    "name": "극복의 해",
+    "en": "THE RESILIENT",
+    "line": "쉽지 않은 날에도 이어 온 하루.",
+    "value": "버텨 낸 시간",
+    "keyword": "용기",
+    "color": "#7779a0"
+  },
+  {
+    "id": "shining",
+    "name": "빛나는 해",
+    "en": "THE SHINING",
+    "line": "평범한 하루에서 찾은 기쁨.",
+    "value": "즐거운 순간",
+    "keyword": "기쁨",
+    "color": "#b48b31"
+  },
+  {
+    "id": "discoverer",
+    "name": "발견의 해",
+    "en": "THE DISCOVERER",
+    "line": "몰랐던 나를 하나씩 알아간 시간.",
+    "value": "새로운 관심",
+    "keyword": "발견",
+    "color": "#527f95"
+  },
+  {
+    "id": "restorer",
+    "name": "쉼의 해",
+    "en": "THE RESTORER",
+    "line": "잠시 멈추어 나를 돌본 시간.",
+    "value": "나를 돌봄",
+    "keyword": "여유",
+    "color": "#718e85"
+  },
+  {
+    "id": "transformer",
+    "name": "전환의 해",
+    "en": "THE TRANSFORMER",
+    "line": "다음 장을 위해 바꿔 본 방향.",
+    "value": "새로운 시작",
+    "keyword": "변화",
+    "color": "#936c55"
+  }
+]

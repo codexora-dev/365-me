@@ -1,0 +1,589 @@
+[
+  {
+    "id": "word",
+    "title": "지금까지의 {year}년을\n한 단어로 표현한다면?",
+    "kind": "choice",
+    "hint": "가장 가까운 답 하나를 골라주세요.",
+    "options": [
+      {
+        "id": "explorer",
+        "label": "도전",
+        "weights": {
+          "explorer": 3
+        },
+        "keyword": "도전"
+      },
+      {
+        "id": "grower",
+        "label": "성장",
+        "weights": {
+          "grower": 3
+        },
+        "keyword": "성장"
+      },
+      {
+        "id": "connector",
+        "label": "함께",
+        "weights": {
+          "connector": 3
+        },
+        "keyword": "연결"
+      },
+      {
+        "id": "resilient",
+        "label": "버팀",
+        "weights": {
+          "resilient": 3
+        },
+        "keyword": "용기"
+      },
+      {
+        "id": "shining",
+        "label": "기쁨",
+        "weights": {
+          "shining": 3
+        },
+        "keyword": "기쁨"
+      },
+      {
+        "id": "discoverer",
+        "label": "발견",
+        "weights": {
+          "discoverer": 3
+        },
+        "keyword": "발견"
+      },
+      {
+        "id": "restorer",
+        "label": "쉼",
+        "weights": {
+          "restorer": 3
+        },
+        "keyword": "여유"
+      },
+      {
+        "id": "transformer",
+        "label": "변화",
+        "weights": {
+          "transformer": 3
+        },
+        "keyword": "변화"
+      }
+    ]
+  },
+  {
+    "id": "emotion",
+    "title": "올해 자주 찾아왔던\n감정은 무엇인가요?",
+    "kind": "choice",
+    "hint": "가장 가까운 답 하나를 골라주세요.",
+    "options": [
+      {
+        "id": "explorer",
+        "label": "설렘",
+        "weights": {
+          "explorer": 3
+        },
+        "keyword": "도전"
+      },
+      {
+        "id": "grower",
+        "label": "뿌듯함",
+        "weights": {
+          "grower": 3
+        },
+        "keyword": "성장"
+      },
+      {
+        "id": "connector",
+        "label": "고마움",
+        "weights": {
+          "connector": 3
+        },
+        "keyword": "연결"
+      },
+      {
+        "id": "resilient",
+        "label": "막막함",
+        "weights": {
+          "resilient": 3
+        },
+        "keyword": "용기"
+      },
+      {
+        "id": "shining",
+        "label": "즐거움",
+        "weights": {
+          "shining": 3
+        },
+        "keyword": "기쁨"
+      },
+      {
+        "id": "discoverer",
+        "label": "호기심",
+        "weights": {
+          "discoverer": 3
+        },
+        "keyword": "발견"
+      },
+      {
+        "id": "restorer",
+        "label": "평온함",
+        "weights": {
+          "restorer": 3
+        },
+        "keyword": "여유"
+      },
+      {
+        "id": "transformer",
+        "label": "두려움과 기대",
+        "weights": {
+          "transformer": 3
+        },
+        "keyword": "변화"
+      }
+    ]
+  },
+  {
+    "id": "month",
+    "title": "가장 오래 기억하고 싶은\n달은 언제인가요?",
+    "kind": "month",
+    "hint": "올해 이미 지나왔거나 지금 보내고 있는 달 중에서 골라주세요."
+  },
+  {
+    "id": "time",
+    "title": "올해 가장 많은 시간을\n어디에 썼나요?",
+    "kind": "choice",
+    "hint": "가장 가까운 답 하나를 골라주세요.",
+    "options": [
+      {
+        "id": "explorer",
+        "label": "처음 해보는 일",
+        "weights": {
+          "explorer": 3
+        },
+        "keyword": "도전"
+      },
+      {
+        "id": "grower",
+        "label": "배움과 연습",
+        "weights": {
+          "grower": 3
+        },
+        "keyword": "성장"
+      },
+      {
+        "id": "connector",
+        "label": "사람들과의 만남",
+        "weights": {
+          "connector": 3
+        },
+        "keyword": "연결"
+      },
+      {
+        "id": "resilient",
+        "label": "어려운 일 해결하기",
+        "weights": {
+          "resilient": 3
+        },
+        "keyword": "용기"
+      },
+      {
+        "id": "shining",
+        "label": "좋아하는 일 즐기기",
+        "weights": {
+          "shining": 3
+        },
+        "keyword": "기쁨"
+      },
+      {
+        "id": "discoverer",
+        "label": "관심사 찾아보기",
+        "weights": {
+          "discoverer": 3
+        },
+        "keyword": "발견"
+      },
+      {
+        "id": "restorer",
+        "label": "휴식과 일상 돌보기",
+        "weights": {
+          "restorer": 3
+        },
+        "keyword": "여유"
+      },
+      {
+        "id": "transformer",
+        "label": "생활의 변화 준비하기",
+        "weights": {
+          "transformer": 3
+        },
+        "keyword": "변화"
+      }
+    ]
+  },
+  {
+    "id": "challenge",
+    "title": "새로운 일 앞에서\n어떤 시간을 보냈나요?",
+    "kind": "choice",
+    "hint": "가장 가까운 답 하나를 골라주세요.",
+    "options": [
+      {
+        "id": "explorer",
+        "label": "일단 시작해 봤어요",
+        "weights": {
+          "explorer": 3
+        },
+        "keyword": "도전"
+      },
+      {
+        "id": "grower",
+        "label": "차근차근 연습했어요",
+        "weights": {
+          "grower": 3
+        },
+        "keyword": "성장"
+      },
+      {
+        "id": "connector",
+        "label": "누군가와 함께했어요",
+        "weights": {
+          "connector": 3
+        },
+        "keyword": "연결"
+      },
+      {
+        "id": "resilient",
+        "label": "어려워도 이어 갔어요",
+        "weights": {
+          "resilient": 3
+        },
+        "keyword": "용기"
+      },
+      {
+        "id": "shining",
+        "label": "즐기는 데 집중했어요",
+        "weights": {
+          "shining": 3
+        },
+        "keyword": "기쁨"
+      },
+      {
+        "id": "discoverer",
+        "label": "나에게 맞는지 살펴봤어요",
+        "weights": {
+          "discoverer": 3
+        },
+        "keyword": "발견"
+      },
+      {
+        "id": "restorer",
+        "label": "잠시 쉬어 갔어요",
+        "weights": {
+          "restorer": 3
+        },
+        "keyword": "여유"
+      },
+      {
+        "id": "transformer",
+        "label": "다른 방향을 택했어요",
+        "weights": {
+          "transformer": 3
+        },
+        "keyword": "변화"
+      }
+    ]
+  },
+  {
+    "id": "proud",
+    "title": "올해의 나에게\n잘했다고 말해주고 싶은 건?",
+    "kind": "choice",
+    "hint": "가장 가까운 답 하나를 골라주세요.",
+    "options": [
+      {
+        "id": "explorer",
+        "label": "용기 낸 것",
+        "weights": {
+          "explorer": 3
+        },
+        "keyword": "도전"
+      },
+      {
+        "id": "grower",
+        "label": "꾸준히 해본 것",
+        "weights": {
+          "grower": 3
+        },
+        "keyword": "성장"
+      },
+      {
+        "id": "connector",
+        "label": "곁을 지켜준 것",
+        "weights": {
+          "connector": 3
+        },
+        "keyword": "연결"
+      },
+      {
+        "id": "resilient",
+        "label": "하루를 지나온 것",
+        "weights": {
+          "resilient": 3
+        },
+        "keyword": "용기"
+      },
+      {
+        "id": "shining",
+        "label": "마음껏 웃은 것",
+        "weights": {
+          "shining": 3
+        },
+        "keyword": "기쁨"
+      },
+      {
+        "id": "discoverer",
+        "label": "나를 알아간 것",
+        "weights": {
+          "discoverer": 3
+        },
+        "keyword": "발견"
+      },
+      {
+        "id": "restorer",
+        "label": "내 마음을 돌본 것",
+        "weights": {
+          "restorer": 3
+        },
+        "keyword": "여유"
+      },
+      {
+        "id": "transformer",
+        "label": "변화를 받아들인 것",
+        "weights": {
+          "transformer": 3
+        },
+        "keyword": "변화"
+      }
+    ]
+  },
+  {
+    "id": "value",
+    "title": "올해 더 소중해진 것은\n무엇인가요?",
+    "kind": "choice",
+    "hint": "가장 가까운 답 하나를 골라주세요.",
+    "options": [
+      {
+        "id": "explorer",
+        "label": "경험",
+        "weights": {
+          "explorer": 3
+        },
+        "keyword": "도전"
+      },
+      {
+        "id": "grower",
+        "label": "배움",
+        "weights": {
+          "grower": 3
+        },
+        "keyword": "성장"
+      },
+      {
+        "id": "connector",
+        "label": "관계",
+        "weights": {
+          "connector": 3
+        },
+        "keyword": "연결"
+      },
+      {
+        "id": "resilient",
+        "label": "내 안의 힘",
+        "weights": {
+          "resilient": 3
+        },
+        "keyword": "용기"
+      },
+      {
+        "id": "shining",
+        "label": "작은 기쁨",
+        "weights": {
+          "shining": 3
+        },
+        "keyword": "기쁨"
+      },
+      {
+        "id": "discoverer",
+        "label": "나만의 취향",
+        "weights": {
+          "discoverer": 3
+        },
+        "keyword": "발견"
+      },
+      {
+        "id": "restorer",
+        "label": "마음의 여유",
+        "weights": {
+          "restorer": 3
+        },
+        "keyword": "여유"
+      },
+      {
+        "id": "transformer",
+        "label": "새로운 가능성",
+        "weights": {
+          "transformer": 3
+        },
+        "keyword": "변화"
+      }
+    ]
+  },
+  {
+    "id": "change",
+    "title": "작년의 나와 비교하면\n어떤 변화가 있었나요?",
+    "kind": "choice",
+    "hint": "가장 가까운 답 하나를 골라주세요.",
+    "options": [
+      {
+        "id": "explorer",
+        "label": "행동하는 일이 늘었어요",
+        "weights": {
+          "explorer": 3
+        },
+        "keyword": "도전"
+      },
+      {
+        "id": "grower",
+        "label": "할 수 있는 게 늘었어요",
+        "weights": {
+          "grower": 3
+        },
+        "keyword": "성장"
+      },
+      {
+        "id": "connector",
+        "label": "소중한 사람이 생겼어요",
+        "weights": {
+          "connector": 3
+        },
+        "keyword": "연결"
+      },
+      {
+        "id": "resilient",
+        "label": "어려운 날을 지나왔어요",
+        "weights": {
+          "resilient": 3
+        },
+        "keyword": "용기"
+      },
+      {
+        "id": "shining",
+        "label": "일상의 즐거움을 찾았어요",
+        "weights": {
+          "shining": 3
+        },
+        "keyword": "기쁨"
+      },
+      {
+        "id": "discoverer",
+        "label": "내가 좋아하는 걸 알았어요",
+        "weights": {
+          "discoverer": 3
+        },
+        "keyword": "발견"
+      },
+      {
+        "id": "restorer",
+        "label": "쉬는 법을 배웠어요",
+        "weights": {
+          "restorer": 3
+        },
+        "keyword": "여유"
+      },
+      {
+        "id": "transformer",
+        "label": "생활의 방향이 바뀌었어요",
+        "weights": {
+          "transformer": 3
+        },
+        "keyword": "변화"
+      }
+    ]
+  },
+  {
+    "id": "memory",
+    "title": "기억하고 싶은 순간을\n한 줄로 남겨볼까요?",
+    "kind": "text",
+    "hint": "작은 장면도 좋아요. 쓰고 싶지 않다면 건너뛰어도 괜찮아요.",
+    "optional": true
+  },
+  {
+    "id": "message",
+    "title": "올해의 나에게\n어떤 말을 해주고 싶나요?",
+    "kind": "text",
+    "hint": "이 문장은 공유 이미지에 기본으로 포함되지 않아요.",
+    "optional": true
+  },
+  {
+    "id": "future",
+    "title": "{nextYear}년에는\n무엇이 가장 기대되나요?",
+    "kind": "choice",
+    "hint": "가장 가까운 답 하나를 골라주세요.",
+    "options": [
+      {
+        "id": "explorer",
+        "label": "새로운 경험",
+        "weights": {},
+        "keyword": "도전"
+      },
+      {
+        "id": "grower",
+        "label": "배우고 싶은 것",
+        "weights": {},
+        "keyword": "성장"
+      },
+      {
+        "id": "connector",
+        "label": "함께할 시간",
+        "weights": {},
+        "keyword": "연결"
+      },
+      {
+        "id": "resilient",
+        "label": "조금 더 편안한 하루",
+        "weights": {},
+        "keyword": "용기"
+      },
+      {
+        "id": "shining",
+        "label": "즐거운 일들",
+        "weights": {},
+        "keyword": "기쁨"
+      },
+      {
+        "id": "discoverer",
+        "label": "새로운 관심사",
+        "weights": {},
+        "keyword": "발견"
+      },
+      {
+        "id": "restorer",
+        "label": "충분한 휴식",
+        "weights": {},
+        "keyword": "여유"
+      },
+      {
+        "id": "transformer",
+        "label": "새로운 시작",
+        "weights": {},
+        "keyword": "변화"
+      }
+    ]
+  },
+  {
+    "id": "letter",
+    "title": "내년의 나에게\n짧은 메모를 남겨주세요.",
+    "kind": "text",
+    "hint": "지켜야 할 약속보다는, 기억하고 싶은 마음으로.",
+    "optional": true
+  }
+]
